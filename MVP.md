@@ -4,6 +4,7 @@
 
 + [Hosting on Heroku](#) (0.5 days)
 + [User Authentication](#) (1-2 days)
++ [Production README](#) (0.5 days)
 + [Projects](#) (2 days)
 + [Backing projects & rewards](#) (2 days)
 + [Search](#) (1 day)
