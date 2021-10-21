@@ -12,6 +12,9 @@
 | location_id     	| integer   	| not null                  	|
 | biography       	| string    	|                           	|
 
+  + index on email, unique: true
+  + index on session_token, unique: true
+
 # projects
 
 | column name 	| data type 	|             details            	|
@@ -58,6 +61,8 @@
 | shipping_type | string    | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
+
+pledges
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
