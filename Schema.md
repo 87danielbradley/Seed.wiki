@@ -42,46 +42,46 @@
 
 | column name | data type | details                |
 |:-------------|:-----------|:------------------------|
-| id          | integer   | not null,  primary key |
-| name        | string    | not null, indexed      |
+| `id`          | integer   | not null,  primary key |
+| `name`        | string    | not null, indexed      |
 
-  + index on name
+  + index on `name`
 
 # categories
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
-| id          | integer   | not null,  primary key    |
-| name        | string    | not null, indexed, unique |
+| `id`          | integer   | not null,  primary key    |
+| `name`        | string    | not null, indexed, unique |
 
-  + index on name, unique: true
+  + index on `name`, unique: true
 
 # rewards
 
 | column name   | data type | details                        |
 |:---------------|:-----------|:--------------------------------|
-| id            | integer   | not null,  primary key         |
-| pledge_amount | integer   | not null                       |
-| title         | string    | not null                       |
-| description   | string    | not null                       |
-| delivery_date | datetime  | not null                       |
-| limit         | integer   | not null                       |
-| project_id    | integer   | not null, indexed, foreign key |
-| shipping_type | string    | not null                       |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| `id`            | integer   | not null,  primary key         |
+| `pledge_amount` | integer   | not null                       |
+| `title`         | string    | not null                       |
+| `description`   | string    | not null                       |
+| `delivery_date` | datetime  | not null                       |
+| `limit`         | integer   | not null                       |
+| `project_id`    | integer   | not null, indexed, foreign key |
+| `shipping_type` | string    | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
-  + index on project_id
-  + project_id references projects
+  + index on `project_id`
+  + `project_id` references `projects`
 
 pledges
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key |
-| pledge_id      | integer   | not null, foreign key |
-| pledged_amount | float     | not null              |
-| reward_id      | integer   | not null, foreign key |
+| `id`             | integer   | not null, primary key |
+| `pledge_id`      | integer   | not null, foreign key |
+| `pledged_amount` | float     | not null              |
+| `reward_id`      | integer   | not null, foreign key |
 
-  + pledge_id references users
-  + reward_id references rewards
+  + `pledge_id` references `users`
+  + `reward_id` references `rewards`
