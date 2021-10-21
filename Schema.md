@@ -2,7 +2,7 @@
 
 |   column name   	| data type 	|          details          	|
 |:---------------	|:---------	|:-------------------------	|
-| id              	| integer   	| not null, primary key     	|
+| `id`              	| integer   	| not null, primary key     	|
 | name            	| string    	| not null                  	|
 | email           	| string    	| not null, indexed, unique 	|
 | password_digest 	| string    	| not null                  	|
@@ -32,6 +32,11 @@
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
 
+  + index on author_id
+  + index on title, unique: true
+  + author_id references users
+  + location_id references location
+  + category_id references categories
 
 # location
 
@@ -40,12 +45,16 @@
 | id          | integer   | not null,  primary key |
 | name        | string    | not null, indexed      |
 
+  + index on name
+
 # categories
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null,  primary key    |
 | name        | string    | not null, indexed, unique |
+
+  + index on name, unique: true
 
 # rewards
 
@@ -62,6 +71,9 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
+  + index on project_id
+  + project_id references projects
+
 pledges
 
 | column name    | data type | details               |
@@ -71,3 +83,5 @@ pledges
 | pledged_amount | float     | not null              |
 | reward_id      | integer   | not null, foreign key |
 
+  + pledge_id references users
+  + reward_id references rewards
