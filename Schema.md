@@ -74,7 +74,7 @@
   + index on `project_id`
   + `project_id` references `projects`
 
-pledges
+# pledges
 
 |   **column name**  	| **data type** 	|          **details**          	|
 |----------------|-----------|-----------------------|
