@@ -15,7 +15,7 @@
   + index on `email`, unique: true
   + index on `session_token`, unique: true
 
-# projects
+# `projects`
 
 |   **column name**  	| **data type** 	|          **details**          	|
 |:-----------	|:---------	|:------------------------------	|
@@ -38,7 +38,7 @@
   + `location_id` references `location`
   + `category_id` references `categories`
 
-# location
+# `location`
 
 |   **column name**  	| **data type** 	|          **details**          	|
 |:-------------|:-----------|:------------------------|
@@ -47,7 +47,7 @@
 
   + index on `name`
 
-# categories
+# `categories`
 
 |   **column name**  	| **data type** 	|          **details**          	|
 |-------------|-----------|---------------------------|
@@ -56,7 +56,7 @@
 
   + index on `name`, unique: true
 
-# rewards
+# `rewards`
 
 |   **column name**  	| **data type** 	|          **details**          	|
 |:---------------|:-----------|:--------------------------------|
@@ -74,7 +74,7 @@
   + index on `project_id`
   + `project_id` references `projects`
 
-# pledges
+# `pledges`
 
 |   **column name**  	| **data type** 	|          **details**          	|
 |----------------|-----------|-----------------------|
