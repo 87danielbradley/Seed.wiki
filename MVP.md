@@ -1,12 +1,3 @@
-<style>
-mark{
- color: red;
- background: blue;
-
-}
-
-</style>
-<mark>
 ### 1. [Hosting on Heroku](#) (0.5 days)
   + Deploy Skeleton to Heroku.
   
@@ -35,5 +26,4 @@ mark{
   + Logged in users can like projects.
   
 8. [Bonus: Credit card payments](#)(1 day)
-  + Logged in users can back projects with active credit card.
-</mark>
+  + Logged in users can back projects with active credit card.{.red}
