@@ -22,8 +22,8 @@
 | `id`          	| integer   	| not null, primary key          	|
 | `author_id`   	| integer   	| not null, indexed, foreign key 	|
 | `title`       	| string    	| not null, indexed, unique      	|
-| `description` 	| string    	| not null                       	|
-| `body`        	| string    	| not null                       	|
+| `description` 	| text    	| not null                       	|
+| `body`        	| text    	| not null                       	|
 | `category_id` 	| integer   	| not null                       	|
 | `location_id` 	| integer   	| not null                       	|
 | `start_date`  	| datetime  	| not null, indexed, unique      	|
@@ -31,6 +31,8 @@
 | `goal`        	| integer   	| not null                       	|
 | `created_at`  	| datetime  	| not null                       	|
 | `updated_at`  	| datetime  	| not null                       	|
+| `risks`  	| text  	| not null                       	|
+
 
   + index on `author_id`
   + index on `title`, unique: true
