@@ -17,7 +17,7 @@
 
 # projects
 
-| column name 	| data type 	|             details            	|
+|   **column name**  	| **data type** 	|          **details**          	|
 |:-----------	|:---------	|:------------------------------	|
 | `id`          	| integer   	| not null, primary key          	|
 | `author_id`   	| integer   	| not null, indexed, foreign key 	|
@@ -40,7 +40,7 @@
 
 # location
 
-| column name | data type | details                |
+|   **column name**  	| **data type** 	|          **details**          	|
 |:-------------|:-----------|:------------------------|
 | `id`          | integer   | not null,  primary key |
 | `name`        | string    | not null, indexed      |
@@ -49,7 +49,7 @@
 
 # categories
 
-| column name | data type | details                   |
+|   **column name**  	| **data type** 	|          **details**          	|
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null,  primary key    |
 | `name`        | string    | not null, indexed, unique |
@@ -58,7 +58,7 @@
 
 # rewards
 
-| column name   | data type | details                        |
+|   **column name**  	| **data type** 	|          **details**          	|
 |:---------------|:-----------|:--------------------------------|
 | `id`            | integer   | not null,  primary key         |
 | `pledge_amount` | integer   | not null                       |
@@ -76,7 +76,7 @@
 
 pledges
 
-| column name    | data type | details               |
+|   **column name**  	| **data type** 	|          **details**          	|
 |----------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
 | `pledge_id`      | integer   | not null, foreign key |
