@@ -11,6 +11,7 @@
   + Projects be Created/Editted by logged in project owner.
   + Require ownership and user to be logged in to edit projects.  Will not be able to edit another user's project.
   + Projects can have many backers but belongs to one owner.
+  + Projects will deploy full CRUD for logged in user/owner.
   
 ### 4. [Backing projects & rewards](#) (2 days)
   + Users can create projects and back projects while signed in.
