@@ -59,3 +59,10 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| pledge_id      | integer   | not null, foreign key |
+| pledged_amount | float     | not null              |
+| reward_id      | integer   | not null, foreign key |
+
