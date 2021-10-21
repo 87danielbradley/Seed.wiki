@@ -1,3 +1,5 @@
+This is a overview of my Postgres Database Schema
+
 # `users`
 
 |   **column name**  	| **data type** 	|          **details**          	|
