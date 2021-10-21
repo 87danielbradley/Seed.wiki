@@ -4,11 +4,13 @@
 ### 2. [User Authentication](#) (1-2 days)
   + Unique log-in and log-out splash page.
   + Allow users to sign up new accounts and login/logout of existing accounts.
-  + Users can view projects without being logged in.  Require ownership and logged in to edit projects.
+  + Users can view projects without being logged in.  
   + Appropriate error messages will be displayed when trying to edit Projects or back Projects without being logged in.
   
 ### 3. [Projects](#) (2 days)
   + Projects be Created/Editted by logged in project owner.
+  + Require ownership and user to be logged in to edit projects.  Will not be able to edit another user's project.
+  + Projects can have many backers but belongs to one owner.
   
 ### 4. [Backing projects & rewards](#) (2 days)
   + Users can create projects and back projects while signed in.
@@ -16,6 +18,7 @@
 
 ### 5. [Search](#) (1 day)
   + Any user can search for projects.
+  + Does not require user to log in to view projects.
 
 ### 6. [Production README](#) (0.5 days)
 
