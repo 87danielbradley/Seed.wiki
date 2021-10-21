@@ -87,3 +87,16 @@
 
   + `pledge_id` references `users`
   + `reward_id` references `rewards`
+
+# faq
+
+| **column name** 	| **data type** 	| **details**               	|
+|-------------	|-----------	|-----------------------	|
+| `id`          	| integer   	| not null, primary key 	|
+| `project_id`  	| integer   	| not null, foreign key 	|
+| `question`    	| text      	| not null              	|
+| `answer`      	| text      	| not null              	|
+| `created_at`  	| datetime  	| not null              	|
+| `updated_at`  	| datetime  	| not null              	|
+  + `project_id` references `project`
+
