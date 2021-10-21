@@ -1,3 +1,5 @@
+Seed is a crowdfunding Kickstarter clone.  This platforms allows visionaries and designers to share a glimpse of their dreams so we can come together to bring them into reality.  Users can help fertilize seeds(back projects) to help reach growth stages(funding goals).  Users can sow seeds(create new projects) or fertilize other user's seeds (fund projects).
+
 ### 1. [Hosting on Heroku](#) (0.5 days)
   + Deploy Skeleton to Heroku.
   
