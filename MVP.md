@@ -22,7 +22,7 @@
 ### 7. [Categories / Discover feature](#)(2 days)
   + Categories link active projects with category tag.
 
-### 8. [Bonus: Likes]
+### 8. [Bonus: Likes](#)
   + Logged in users can like projects.
   
 8. [Bonus: Credit card payments](#)(1 day)
