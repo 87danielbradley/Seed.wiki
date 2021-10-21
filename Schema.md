@@ -36,8 +36,26 @@
 |:-------------|:-----------|:------------------------|
 | id          | integer   | not null,  primary key |
 | name        | string    | not null, indexed      |
-| created_at  | datetime  | not null               |
-| updated_at  | datetime  | not null               |
 
 # categories
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null,  primary key    |
+| name        | string    | not null, indexed, unique |
+
+# rewards
+
+| column name   | data type | details                        |
+|:---------------|:-----------|:--------------------------------|
+| id            | integer   | not null,  primary key         |
+| pledge_amount | integer   | not null                       |
+| title         | string    | not null                       |
+| description   | string    | not null                       |
+| delivery_date | datetime  | not null                       |
+| limit         | integer   | not null                       |
+| project_id    | integer   | not null, indexed, foreign key |
+| shipping_type | string    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
