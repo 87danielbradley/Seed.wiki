@@ -2,7 +2,7 @@ Welcome to the Seed wiki!
 
 # Seed Design Index
 
-### Seed Live Demo
+### [Seed Live Demo](#)
 
 + [MVP list](https://github.com/87danielbradley/Seed/wiki/MVP)
 + [Schema](https://github.com/87danielbradley/Seed/wiki/Schema)
