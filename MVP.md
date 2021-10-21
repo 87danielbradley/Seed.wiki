@@ -1,12 +1,12 @@
 <style>
-mvp{
+mark{
  color: red;
  background: blue;
 
 }
 
 </style>
-<mvp>
+<mark>
 ### 1. [Hosting on Heroku](#) (0.5 days)
   + Deploy Skeleton to Heroku.
   
@@ -36,4 +36,4 @@ mvp{
   
 8. [Bonus: Credit card payments](#)(1 day)
   + Logged in users can back projects with active credit card.
-</mvp>
+</mark>
