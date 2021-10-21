@@ -25,5 +25,5 @@
 ### 8. [Bonus: Likes](#)
   + Logged in users can like projects.
   
-8. [Bonus: Credit card payments](#)(1 day)
+### 9. [Bonus: Credit card payments](#)(1 day)
   + Logged in users can back projects with active credit card.
