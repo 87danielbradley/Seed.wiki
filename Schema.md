@@ -1,4 +1,4 @@
-# users table
+# users
 
 |   column name   	| data type 	|          details          	|
 |:---------------	|:---------	|:-------------------------	|
@@ -12,7 +12,7 @@
 | location_id     	| integer   	| not null                  	|
 | biography       	| string    	|                           	|
 
-# projects table
+# projects
 
 | column name 	| data type 	|             details            	|
 |:-----------	|:---------	|:------------------------------	|
@@ -30,7 +30,7 @@
 | updated_at  	| datetime  	| not null                       	|
 
 
-# Location
+# location
 
 | column name | data type | details                |
 |:-------------|:-----------|:------------------------|
@@ -39,5 +39,5 @@
 | created_at  | datetime  | not null               |
 | updated_at  | datetime  | not null               |
 
-# Categories
+# categories
 
