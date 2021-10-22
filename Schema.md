@@ -42,7 +42,7 @@ This is a overview of my Postgres Database Schema
   + `location_id` references `location`
   + `category_id` references `categories`
 
-# `location`
+# `locations`
 
 |   **column name**  	| **data type** 	|          **details**          	|
 |:-------------|:-----------|:------------------------|
