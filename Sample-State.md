@@ -1,4 +1,4 @@
-```
+```js
 {
   entities: {
     projects: {
@@ -101,4 +101,4 @@
     projectForm: ["Project body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}```
+}
