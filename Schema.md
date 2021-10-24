@@ -90,7 +90,7 @@ This is a overview of my Postgres Database Schema
   + `pledge_id` references `users`
   + `reward_id` references `rewards`
 
-# faq
+# faqs
 
 | **column name** 	| **data type** 	| **details**               	|
 |-------------	|-----------	|-----------------------	|
