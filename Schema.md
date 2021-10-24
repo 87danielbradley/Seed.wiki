@@ -28,7 +28,7 @@ This is a overview of my Postgres Database Schema
 | `body`        	| text    	| not null                       	|
 | `category_id` 	| integer   	| not null                       	|
 | `location_id` 	| integer   	| not null                       	|
-| `start_date`  	| datetime  	| not null, indexed, unique      	|
+| `start_date`  	| datetime  	| not null |      	|
 | `end_date`    	| datetime  	| not null                       	|
 | `goal`        	| integer   	| not null                       	|
 | `created_at`  	| datetime  	| not null                       	|
