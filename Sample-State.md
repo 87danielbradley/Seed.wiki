@@ -8,10 +8,10 @@
         body: "...",
         title: "...",
         description: "...",
-        category_id: "...",
-        location_id: "...",
-        start_date: "...",
-        end_date: "...",
+        categoryId: "...",
+        locationId: "...",
+        startDate: "...",
+        endDate: "...",
         goal: "...",
         risks: "..."
       },
@@ -21,10 +21,10 @@
         body: "...",
         title: "...",
         description: "...",
-        category_id: "...",
-        location_id: "...",
-        start_date: "...",
-        end_date: "...",
+        categoryId: "...",
+        locationId: "...",
+        startDate: "...",
+        endDate: "...",
         goal: "...",
         risks: "..."
       },
@@ -34,10 +34,10 @@
         body: "...",
         title: "...",
         description: "...",
-        category_id: "...",
-        location_id: "...",
-        start_date: "...",
-        end_date: "...",
+        categoryId: "...",
+        locationId: "...",
+        startDate: "...",
+        endDate: "...",
         goal: "...",
         risks: "..."
       }
@@ -67,14 +67,14 @@
     pledges: {
         1: {
            id: 1, 
-           pledge_id: 2,
-           reward_id: 4
+           pledgeId: 2,
+           rewardId: 4
         }
     },
-    faq: {
+    faqs: {
         1: {
            id: 1, 
-           project_id: 2,
+           projectId: 2,
            question: '...',
            answer: '...'
         }
@@ -82,13 +82,13 @@
       rewards: {
         1: {
            id: 1, 
-           pledge_amount: 300,
+           pledgeAmount: 300,
            title: "...",
            description: "...",
-           delivery_date: "Feb 2022",
+           deliveryDate: "Feb 2022",
            limit: 3,
-           project_id: 3,
-           shipping_type: "..."
+           projectId: 3,
+           shippingType: "..."
         }
     }
   },
