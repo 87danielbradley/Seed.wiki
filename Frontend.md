@@ -24,4 +24,4 @@
 + `/projects/:projectId/edit`
   + ProjectForm
 
-+ `/projects/categories/:categoryId
++ `/projects/categories/:categoryId`
