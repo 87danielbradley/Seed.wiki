@@ -25,3 +25,4 @@
   + ProjectForm
 
 + `/projects/categories/:categoryId`
+  + CategoryShow
