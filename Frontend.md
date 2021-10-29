@@ -9,7 +9,7 @@
 
 + `/users/:userId`
   + ProfileComponent
-  + ProjectIndex
+  + UserProjectIndex
     + ProjectIndexItem
 
 + `/projects`
